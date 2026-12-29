@@ -1,0 +1,758 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "name": "Salma Idrissi",
+      "email": "admin@atlas.ma",
+      "phone": "0612345678",
+      "password_hash": "$2b$10$wllUQe5JiEEZ/4OgUWXPkOLBmNOMseQ/.6YtCpsrv7NqF9teayDom",
+      "role": "admin",
+      "status": "approved",
+      "reason": null,
+      "photo": null,
+      "qualifications": "",
+      "experience": "",
+      "specialties": [],
+      "enabled": 1
+    },
+    {
+      "id": "formateur",
+      "name": "Ahmed Alami",
+      "email": "formateur@atlas.ma",
+      "phone": "0612345678",
+      "password_hash": "$2b$10$wllUQe5JiEEZ/4OgUWXPkOLBmNOMseQ/.6YtCpsrv7NqF9teayDom",
+      "role": "teacher",
+      "status": "approved",
+      "reason": null,
+      "photo": null,
+      "qualifications": "Master en ingénierie et pédagogie numérique",
+      "experience": "6 ans de formation professionnelle à Casablanca",
+      "specialties": [
+        "web",
+        "data",
+        "ai",
+        "cyber"
+      ],
+      "enabled": 1
+    },
+    {
+      "id": "sara",
+      "name": "Sara Bennani",
+      "email": "sara@atlas.ma",
+      "phone": "0612345678",
+      "password_hash": "$2b$10$wllUQe5JiEEZ/4OgUWXPkOLBmNOMseQ/.6YtCpsrv7NqF9teayDom",
+      "role": "teacher",
+      "status": "approved",
+      "reason": null,
+      "photo": null,
+      "qualifications": "Master en ingénierie et pédagogie numérique",
+      "experience": "6 ans de formation professionnelle à Casablanca",
+      "specialties": [
+        "ux",
+        "project",
+        "marketing"
+      ],
+      "enabled": 1
+    },
+    {
+      "id": "yassine",
+      "name": "Yassine Amrani",
+      "email": "yassine@atlas.ma",
+      "phone": "0612345678",
+      "password_hash": "$2b$10$wllUQe5JiEEZ/4OgUWXPkOLBmNOMseQ/.6YtCpsrv7NqF9teayDom",
+      "role": "teacher",
+      "status": "pending",
+      "reason": null,
+      "photo": null,
+      "qualifications": "Master en ingénierie et pédagogie numérique",
+      "experience": "6 ans de formation professionnelle à Casablanca",
+      "specialties": [
+        "data"
+      ],
+      "enabled": 1
+    },
+    {
+      "id": "apprenant",
+      "name": "Ismail Nafi",
+      "email": "apprenant@atlas.ma",
+      "phone": "0612345678",
+      "password_hash": "$2b$10$wllUQe5JiEEZ/4OgUWXPkOLBmNOMseQ/.6YtCpsrv7NqF9teayDom",
+      "role": "student",
+      "status": "approved",
+      "reason": null,
+      "photo": null,
+      "qualifications": "",
+      "experience": "",
+      "specialties": [],
+      "enabled": 1
+    },
+    {
+      "id": "lina",
+      "name": "Lina Saïdi",
+      "email": "lina@atlas.ma",
+      "phone": "0612345678",
+      "password_hash": "$2b$10$wllUQe5JiEEZ/4OgUWXPkOLBmNOMseQ/.6YtCpsrv7NqF9teayDom",
+      "role": "student",
+      "status": "approved",
+      "reason": null,
+      "photo": null,
+      "qualifications": "",
+      "experience": "",
+      "specialties": [],
+      "enabled": 1
+    }
+  ],
+  "domains": [
+    {
+      "id": "tech",
+      "name": "Informatique",
+      "parent": null
+    },
+    {
+      "id": "web",
+      "name": "Développement web",
+      "parent": "tech"
+    },
+    {
+      "id": "data",
+      "name": "Data Science",
+      "parent": "tech"
+    },
+    {
+      "id": "ai",
+      "name": "Intelligence artificielle",
+      "parent": "tech"
+    },
+    {
+      "id": "cyber",
+      "name": "Cybersécurité",
+      "parent": "tech"
+    },
+    {
+      "id": "management",
+      "name": "Management",
+      "parent": null
+    },
+    {
+      "id": "project",
+      "name": "Gestion de projets",
+      "parent": "management"
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing digital",
+      "parent": "management"
+    },
+    {
+      "id": "design",
+      "name": "Design",
+      "parent": null
+    },
+    {
+      "id": "ux",
+      "name": "Design UX/UI",
+      "parent": "design"
+    }
+  ],
+  "modules": [
+    {
+      "id": "react",
+      "teacher": "formateur",
+      "domain": "web",
+      "title": "React.js de A à Z",
+      "description": "Créez une application interactive et réutilisez vos composants.",
+      "chapters": [
+        {
+          "title": "Les bases de React",
+          "items": [
+            {
+              "id": "react0",
+              "title": "Présentation de React",
+              "minutes": 20
+            },
+            {
+              "id": "react1",
+              "title": "Installation de l’environnement",
+              "minutes": 30
+            },
+            {
+              "id": "react2",
+              "title": "Premier projet",
+              "minutes": 40
+            }
+          ]
+        },
+        {
+          "title": "Composants et état",
+          "items": [
+            {
+              "id": "react3",
+              "title": "Composants fonctionnels",
+              "minutes": 30
+            },
+            {
+              "id": "react4",
+              "title": "Les props",
+              "minutes": 40
+            },
+            {
+              "id": "react5",
+              "title": "Gestion des événements",
+              "minutes": 30
+            }
+          ]
+        }
+      ],
+      "status": "approved",
+      "reason": null,
+      "revision": 1
+    },
+    {
+      "id": "figma",
+      "teacher": "sara",
+      "domain": "ux",
+      "title": "Figma et design d’interfaces",
+      "description": "Passez de l’idée à un prototype mobile prêt à tester.",
+      "chapters": [
+        {
+          "title": "Maquette mobile",
+          "items": [
+            {
+              "id": "figma0",
+              "title": "Besoins des utilisateurs",
+              "minutes": 20
+            },
+            {
+              "id": "figma1",
+              "title": "Grille et repères",
+              "minutes": 30
+            },
+            {
+              "id": "figma2",
+              "title": "Wireframes",
+              "minutes": 40
+            }
+          ]
+        },
+        {
+          "title": "Prototype interactif",
+          "items": [
+            {
+              "id": "figma3",
+              "title": "Composants",
+              "minutes": 30
+            },
+            {
+              "id": "figma4",
+              "title": "Transitions",
+              "minutes": 40
+            },
+            {
+              "id": "figma5",
+              "title": "Tests utilisateurs",
+              "minutes": 30
+            }
+          ]
+        }
+      ],
+      "status": "approved",
+      "reason": null,
+      "revision": 1
+    },
+    {
+      "id": "python",
+      "teacher": "formateur",
+      "domain": "data",
+      "title": "Analyse de données avec Python",
+      "description": "Explorez un jeu de données et présentez des résultats exploitables.",
+      "chapters": [
+        {
+          "title": "Préparer les données",
+          "items": [
+            {
+              "id": "python0",
+              "title": "Importer un CSV",
+              "minutes": 20
+            },
+            {
+              "id": "python1",
+              "title": "Nettoyer les doublons",
+              "minutes": 30
+            },
+            {
+              "id": "python2",
+              "title": "Valeurs manquantes",
+              "minutes": 40
+            }
+          ]
+        },
+        {
+          "title": "Visualiser les résultats",
+          "items": [
+            {
+              "id": "python3",
+              "title": "Statistiques",
+              "minutes": 30
+            },
+            {
+              "id": "python4",
+              "title": "Graphiques",
+              "minutes": 40
+            },
+            {
+              "id": "python5",
+              "title": "Restitution",
+              "minutes": 30
+            }
+          ]
+        }
+      ],
+      "status": "approved",
+      "reason": null,
+      "revision": 1
+    },
+    {
+      "id": "scrum",
+      "teacher": "sara",
+      "domain": "project",
+      "title": "Piloter un projet agile",
+      "description": "Organisez et animez votre premier sprint avec Scrum.",
+      "chapters": [
+        {
+          "title": "Constituer une équipe",
+          "items": [
+            {
+              "id": "scrum0",
+              "title": "Rôles",
+              "minutes": 20
+            },
+            {
+              "id": "scrum1",
+              "title": "Backlog",
+              "minutes": 30
+            },
+            {
+              "id": "scrum2",
+              "title": "Priorités",
+              "minutes": 40
+            }
+          ]
+        },
+        {
+          "title": "Le sprint",
+          "items": [
+            {
+              "id": "scrum3",
+              "title": "Planification",
+              "minutes": 30
+            },
+            {
+              "id": "scrum4",
+              "title": "Revue",
+              "minutes": 40
+            },
+            {
+              "id": "scrum5",
+              "title": "Rétrospective",
+              "minutes": 30
+            }
+          ]
+        }
+      ],
+      "status": "approved",
+      "reason": null,
+      "revision": 1
+    },
+    {
+      "id": "seo",
+      "teacher": "sara",
+      "domain": "marketing",
+      "title": "Référencement naturel",
+      "description": "Construisez une stratégie éditoriale pour gagner en visibilité.",
+      "chapters": [
+        {
+          "title": "Comprendre la recherche",
+          "items": [
+            {
+              "id": "seo0",
+              "title": "Les requêtes",
+              "minutes": 20
+            },
+            {
+              "id": "seo1",
+              "title": "Intentions",
+              "minutes": 30
+            },
+            {
+              "id": "seo2",
+              "title": "Audit",
+              "minutes": 40
+            }
+          ]
+        },
+        {
+          "title": "Optimiser un article",
+          "items": [
+            {
+              "id": "seo3",
+              "title": "Structure",
+              "minutes": 30
+            },
+            {
+              "id": "seo4",
+              "title": "Maillage",
+              "minutes": 40
+            },
+            {
+              "id": "seo5",
+              "title": "Mesures",
+              "minutes": 30
+            }
+          ]
+        }
+      ],
+      "status": "approved",
+      "reason": null,
+      "revision": 1
+    },
+    {
+      "id": "ai101",
+      "teacher": "formateur",
+      "domain": "ai",
+      "title": "Les bases du machine learning",
+      "description": "Entraînez votre premier modèle de classification.",
+      "chapters": [
+        {
+          "title": "Comprendre le problème",
+          "items": [
+            {
+              "id": "ai1010",
+              "title": "Variables",
+              "minutes": 20
+            },
+            {
+              "id": "ai1011",
+              "title": "Échantillons",
+              "minutes": 30
+            },
+            {
+              "id": "ai1012",
+              "title": "Découpage",
+              "minutes": 40
+            }
+          ]
+        },
+        {
+          "title": "Évaluer le modèle",
+          "items": [
+            {
+              "id": "ai1013",
+              "title": "Entraînement",
+              "minutes": 30
+            },
+            {
+              "id": "ai1014",
+              "title": "Prédiction",
+              "minutes": 40
+            },
+            {
+              "id": "ai1015",
+              "title": "Métriques",
+              "minutes": 30
+            }
+          ]
+        }
+      ],
+      "status": "approved",
+      "reason": null,
+      "revision": 1
+    },
+    {
+      "id": "js",
+      "teacher": "formateur",
+      "domain": "web",
+      "title": "JavaScript moderne",
+      "description": "Manipulez les tableaux et les objets en JavaScript.",
+      "chapters": [
+        {
+          "title": "Débuter",
+          "items": [
+            {
+              "id": "js0",
+              "title": "Variables",
+              "minutes": 20
+            },
+            {
+              "id": "js1",
+              "title": "Fonctions",
+              "minutes": 30
+            },
+            {
+              "id": "js2",
+              "title": "Objets",
+              "minutes": 40
+            }
+          ]
+        },
+        {
+          "title": "Aller plus loin",
+          "items": [
+            {
+              "id": "js3",
+              "title": "Tableaux",
+              "minutes": 30
+            },
+            {
+              "id": "js4",
+              "title": "Promesses",
+              "minutes": 40
+            },
+            {
+              "id": "js5",
+              "title": "Modules",
+              "minutes": 30
+            }
+          ]
+        }
+      ],
+      "status": "pending",
+      "reason": null,
+      "revision": 1
+    }
+  ],
+  "sessions": [
+    {
+      "id": "s0",
+      "module_id": "react",
+      "topics": [
+        "react0",
+        "react1",
+        "react2"
+      ],
+      "price": 250,
+      "capacity": 16,
+      "mode": "both",
+      "location": "Salle Atlas · Casablanca",
+      "link": "",
+      "quiz": [
+        {
+          "text": "Quel hook gère un état local dans React ?",
+          "options": [
+            "useEffect",
+            "useState",
+            "useContext",
+            "useRef"
+          ],
+          "correct": 1,
+          "points": 2
+        },
+        {
+          "text": "Comment transmettre une valeur du parent à un composant enfant ?",
+          "options": [
+            "Par une prop",
+            "Avec une feuille CSS",
+            "Via le terminal"
+          ],
+          "correct": 0,
+          "points": 3
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "module_id": "figma",
+      "topics": [
+        "figma0",
+        "figma1",
+        "figma2"
+      ],
+      "price": 300,
+      "capacity": 16,
+      "mode": "onsite",
+      "location": "Salle Atlas · Casablanca",
+      "link": "",
+      "quiz": []
+    },
+    {
+      "id": "s2",
+      "module_id": "python",
+      "topics": [
+        "python0",
+        "python1",
+        "python2"
+      ],
+      "price": 200,
+      "capacity": 16,
+      "mode": "remote",
+      "location": "",
+      "link": "",
+      "quiz": []
+    },
+    {
+      "id": "s3",
+      "module_id": "scrum",
+      "topics": [
+        "scrum0",
+        "scrum1",
+        "scrum2"
+      ],
+      "price": 320,
+      "capacity": 16,
+      "mode": "both",
+      "location": "Salle Atlas · Casablanca",
+      "link": "",
+      "quiz": []
+    },
+    {
+      "id": "s4",
+      "module_id": "seo",
+      "topics": [
+        "seo0",
+        "seo1",
+        "seo2"
+      ],
+      "price": 180,
+      "capacity": 16,
+      "mode": "onsite",
+      "location": "Salle Atlas · Casablanca",
+      "link": "",
+      "quiz": []
+    },
+    {
+      "id": "s5",
+      "module_id": "ai101",
+      "topics": [
+        "ai1010",
+        "ai1011",
+        "ai1012"
+      ],
+      "price": 400,
+      "capacity": 16,
+      "mode": "remote",
+      "location": "",
+      "link": "",
+      "quiz": []
+    },
+    {
+      "id": "live",
+      "module_id": "react",
+      "topics": [
+        "react0",
+        "react1",
+        "react2"
+      ],
+      "price": 250,
+      "capacity": 16,
+      "mode": "both",
+      "location": "Salle Atlas · Casablanca",
+      "link": "",
+      "quiz": [
+        {
+          "text": "Quel hook gère un état local dans React ?",
+          "options": [
+            "useEffect",
+            "useState",
+            "useContext",
+            "useRef"
+          ],
+          "correct": 1,
+          "points": 2
+        },
+        {
+          "text": "Comment transmettre une valeur du parent à un composant enfant ?",
+          "options": [
+            "Par une prop",
+            "Avec une feuille CSS",
+            "Via le terminal"
+          ],
+          "correct": 0,
+          "points": 3
+        }
+      ]
+    },
+    {
+      "id": "past",
+      "module_id": "react",
+      "topics": [
+        "react0",
+        "react1",
+        "react2"
+      ],
+      "price": 250,
+      "capacity": 16,
+      "mode": "both",
+      "location": "Salle Atlas · Casablanca",
+      "link": "",
+      "quiz": [
+        {
+          "text": "Quel hook gère un état local dans React ?",
+          "options": [
+            "useEffect",
+            "useState",
+            "useContext",
+            "useRef"
+          ],
+          "correct": 1,
+          "points": 2
+        },
+        {
+          "text": "Comment transmettre une valeur du parent à un composant enfant ?",
+          "options": [
+            "Par une prop",
+            "Avec une feuille CSS",
+            "Via le terminal"
+          ],
+          "correct": 0,
+          "points": 3
+        }
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b1",
+      "lesson": "live",
+      "student": "apprenant",
+      "mode": "remote",
+      "attended": 0
+    },
+    {
+      "id": "b2",
+      "lesson": "live",
+      "student": "lina",
+      "mode": "remote",
+      "attended": 0
+    },
+    {
+      "id": "b3",
+      "lesson": "past",
+      "student": "apprenant",
+      "mode": "remote",
+      "attended": 1
+    },
+    {
+      "id": "b4",
+      "lesson": "past",
+      "student": "lina",
+      "mode": "remote",
+      "attended": 1
+    },
+    {
+      "id": "b5",
+      "lesson": "s1",
+      "student": "apprenant",
+      "mode": "onsite",
+      "attended": 0
+    }
+  ],
+  "attempts": [],
+  "reviews": [
+    {
+      "booking": "b4",
+      "stars": 5,
+      "note": "Le premier projet m’a aidée à comprendre les composants.",
+      "id": "r1"
+    }
+  ],
+  "checks": []
+}

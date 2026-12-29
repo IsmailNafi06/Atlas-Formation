@@ -1,0 +1,38 @@
+ATLAS FORMATION   |   ESTEM • React.js
+Ismail Nafi et Ayman Allalou
+
+1. Extraire tout le ZIP dans un nouveau dossier.
+2. Ouvrir le dossier AtlasV2 qui contient demarrer.cjs et package.json.
+3. Dans la barre d’adresse de l’Explorateur Windows, taper cmd puis Entrée.
+4. Pour la présentation, taper cette commande puis Entrée
+
+   node demarrer.cjs --demo
+
+5. Ouvrir http://127.0.0.1:3001 dans Edge ou Chrome.
+6. Laisser la console ouverte. Pour arrêter, utiliser Ctrl+C.
+
+Ce mode crée une nouvelle démonstration temporaire à chaque lancement.
+Pour conserver les données, lancer à la place
+
+   node demarrer.cjs
+
+Le programme crée automatiquement db.json au premier démarrage de ce mode.
+Node.js 22 ou 24 conseillé. Aucune installation npm nécessaire pour la version
+compilée incluse. XAMPP et les anciens lanceurs ne sont plus utilisés.
+
+ACCÈS
+Connexion propose trois boutons de démonstration.
+Administrateur     admin@atlas.ma
+Formateur          formateur@atlas.ma
+Apprenant          apprenant@atlas.ma
+Mot de passe des comptes d’exemple    Atlas2027!
+
+APPEL EN DIRECT
+Ouvrir deux onglets à la même adresse. Utiliser un nouvel onglet vierge
+pour chaque rôle. Se connecter comme formateur puis comme apprenant
+dans des onglets distincts. Sur la séance React.js en cours, cliquer
+sur Présences puis Lancer la vérification. Dans l’autre onglet, cliquer
+sur Je suis présent. La réponse apparaît dans le tableau du formateur.
+
+Le projet utilise une API simulée locale. Utiliser des données fictives.
+Voir README.md pour le fonctionnement du code et les tests.
